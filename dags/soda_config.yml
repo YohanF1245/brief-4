@@ -1,0 +1,8 @@
+data_source data_db:
+  type: postgres
+  connection:
+    host: data-db
+    port: 5432
+    username: data
+    password: data
+    database: data
