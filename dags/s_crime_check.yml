@@ -1,0 +1,37 @@
+checks for chicago_crimes_silver:
+
+  - row_count > 0
+
+  - missing_count(id) = 0
+  - duplicate_count(id) = 0
+
+  - missing_percent(crime_date) = 0
+  - missing_percent(updated_on) < 1
+
+  - missing_percent(latitude) < 1
+  - missing_percent(longitude) < 1
+
+  - min(latitude) >= -90
+  - max(latitude) <= 90
+
+  - min(longitude) >= -180
+  - max(longitude) <= 180
+
+  - missing_percent(primary_type) < 1
+  - missing_percent(description) < 1
+
+  - missing_percent(arrest) < 1
+  - missing_percent(domestic) < 1
+
+  - missing_percent(x_coordinate) < 5
+  - missing_percent(y_coordinate) < 5
+
+  - missing_percent(beat) < 5
+  - missing_percent(district) < 5
+  - missing_percent(ward) < 5
+  - missing_percent(community_area) < 5
+
+  - missing_percent(address) < 50
+  - missing_percent(city) < 50
+  - missing_percent(state) < 50
+  - missing_percent(zip) < 50
